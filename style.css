@@ -1,0 +1,29 @@
+body{
+    background-color: bisque;
+    font-family: Arial;
+    text-align: center;
+}
+.CARD{
+    background-color: chocolate;
+    width: 320px;
+    margin: 100px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+.image{
+    width: 150px;
+    border-radius: 50%;
+}
+#main-title{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+.subtitle{
+    color: gold;
+    font-size: 20px;
+}
+.description{
+    color: white;
+    font-size: 15px;
+}
